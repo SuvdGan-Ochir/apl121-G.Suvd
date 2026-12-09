@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.18">
+    <attributes>
+        <attribute name="name" value="UB Car Restriction - Main Menu"/>
+        <attribute name="authors" value="APL121 Student"/>
+        <attribute name="about" value="Main menu loop for the car registration system"/>
+        <attribute name="saved" value="2026-12-10 00:00:00"/>
+        <attribute name="created" value="2026-12-10 00:00:00"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="choice" type="Integer" array="False" size=""/>
+            <assign variable="choice" expression="-1"/>
+            <while expression="choice != 0">
+                <body>
+                    <output expression="&quot;UB CAR RESTRICTION SYSTEM&quot;" newline="True"/>
+                    <output expression="&quot;1 Add | 2 List | 3 Search | 4 Delete | 5 Update&quot;" newline="True"/>
+                    <output expression="&quot;6 Filter by day | 7 Sort | 8 Statistics | 0 Exit&quot;" newline="True"/>
+                    <input variable="choice"/>
+                    <if expression="choice == 1">
+                        <then>
+                            <output expression="&quot;Add car: collect plate, owner, model, last digit and violations&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="choice == 2">
+                                <then>
+                                    <output expression="&quot;List all registered cars&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="choice == 3">
+                                        <then>
+                                            <output expression="&quot;Search by plate&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="choice == 4">
+                                                <then>
+                                                    <output expression="&quot;Delete a car by plate&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="choice == 5">
+                                                        <then>
+                                                            <output expression="&quot;Update car information&quot;" newline="True"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="choice == 6">
+                                                                <then>
+                                                                    <output expression="&quot;Filter cars using the selected weekday&quot;" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="choice == 7">
+                                                                        <then>
+                                                                            <output expression="&quot;Sort cars by violation count&quot;" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="choice == 8">
+                                                                                <then>
+                                                                                    <output expression="&quot;Show recursive violation statistics&quot;" newline="True"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <if expression="choice != 0">
+                                                                                        <then>
+                                                                                            <output expression="&quot;Invalid menu choice&quot;" newline="True"/>
+                                                                                        </then>
+                                                                                        <else/>
+                                                                                    </if>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </body>
+            </while>
+            <output expression="&quot;Save data and exit&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

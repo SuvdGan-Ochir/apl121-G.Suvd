@@ -1,0 +1,3 @@
+1234УБА|Bat-Erdene|Toyota Prius|4|2
+5678УБВ|Anu|Honda Fit|8|0
+9012УБГ|Munkh|Toyota Aqua|2|5
